@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Jean Baptiste Hitimana</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f1f8;
+      color: #222;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #4b176d, #7b3fa1);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .profile-photo {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid white;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      margin: 20px 0 8px;
+      font-size: 32px;
+    }
+
+    .subtitle {
+      font-size: 17px;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: white;
+      margin-bottom: 22px;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: #5b2180;
+      margin-top: 0;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .info-box {
+      background: #f5eff8;
+      padding: 18px;
+      border-radius: 10px;
+    }
+
+    .info-box strong {
+      color: #5b2180;
+      display: block;
+      margin-bottom: 7px;
+    }
+
+    .interests span {
+      display: inline-block;
+      background: #eee2f5;
+      color: #54206f;
+      padding: 9px 14px;
+      margin: 5px;
+      border-radius: 20px;
+    }
+
+    footer {
+      text-align: center;
+      background: #321044;
+      color: white;
+      padding: 25px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+
+    <img src="profile.jpg"
+         alt="Jean Baptiste Hitimana"
+         class="profile-photo">
+
+    <h1>Jean Baptiste Hitimana</h1>
+
+    <div class="subtitle">
+      Learning • Personal Development • New Experiences
+    </div>
+
+  </header>
+
+
+  <main class="container">
+
+    <section class="card">
+      <h2>About Me</h2>
+
+      <p>
+        Welcome to my personal page.
+
+        I am Jean Baptiste Hitimana, a person who is passionate about
+        learning, personal development and discovering new experiences.
+        I enjoy travelling, exploring new places and expanding my knowledge.
+      </p>
+
+      <p>
+        My goal is to continue learning, growing professionally and
+        making a positive contribution wherever I am.
+      </p>
+    </section>
+
+
+    <section class="card">
+      <h2>My Experience</h2>
+
+      <div class="info">
+
+        <div class="info-box">
+          <strong>Current Work</strong>
+          Cleaning Department
+        </div>
+
+        <div class="info-box">
+          <strong>Previous Experience</strong>
+          Essential Oil Production
+        </div>
+
+        <div class="info-box">
+          <strong>Professional Goal</strong>
+          Continuous learning and development
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="card">
+      <h2>My Interests</h2>
+
+      <div class="interests">
+
+        <span>Travelling</span>
+        <span>Learning</span>
+        <span>Personal Development</span>
+        <span>Discovering New Places</span>
+        <span>New Experiences</span>
+
+      </div>
+    </section>
+
+
+    <section class="card">
+      <h2>Things I Enjoy</h2>
+
+      <p>
+        I enjoy discovering new places, meeting new people, learning new
+        skills and experiencing different cultures.
+      </p>
+
+      <p>
+        I also enjoy apples, pancakes and chapati.
+      </p>
+    </section>
+
+
+    <section class="card">
+      <h2>My Vision</h2>
+
+      <p>
+        To keep learning, develop my skills, discover new opportunities
+        and use my knowledge and experience to create a positive impact.
+      </p>
+    </section>
+
+  </main>
+
+
+  <footer>
+    © 2026 Jean Baptiste Hitimana
+  </footer>
+
+</body>
+  </html>
